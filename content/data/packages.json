@@ -45,11 +45,12 @@
     {
       "name": "xml-schema-validator",
       "title": "XML Schema Validator",
-      "description": "Validación estricta de documentos XML contra esquemas formales XSD del SAT.",
+      "description": "Librería para validaciones de XML con Esquemas XSD",
       "icon": "i-tabler-file-check",
-      "category": "sat",
+      "category": "utilities",
       "repo": "https://github.com/nodecfdi/xml-schema-validator",
-      "docs": false,
+      "version": "3.0.0",
+      "docs": true,
       "featured": false
     },
     {
