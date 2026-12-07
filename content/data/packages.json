@@ -109,12 +109,13 @@
     {
       "name": "cfdi-expresiones",
       "title": "CFDI Expresiones",
-      "description": "Generador de expresiones para códigos QR y validación técnica del SAT según el Anexo 20.",
+      "description": "Librería que contiene objetos de ayuda para crear expresiones de CFDI 3.2, CFDI 3.3, CFDI 4.0, RET 2.0 y RET 1.0 de acuerdo a la información técnica del SAT en el Anexo 20.",
       "icon": "i-tabler-qrcode",
       "category": "cfdi",
       "repo": "https://github.com/nodecfdi/cfdi-expresiones",
-      "docs": false,
-      "featured": false
+      "version": "4.0.0",
+      "docs": true,
+      "featured": true
     },
     {
       "name": "cfdiutils-core",
